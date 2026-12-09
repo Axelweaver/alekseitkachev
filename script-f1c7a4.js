@@ -1,4 +1,4 @@
-// script.js — alekseitkachev.dev
+// script.js - alekseitkachev.dev
 
 /* ---- inject the logo glyph into every [data-logo] slot ---- */
 function injectLogos() {
